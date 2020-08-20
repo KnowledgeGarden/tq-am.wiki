@@ -16,6 +16,8 @@ Haase, Kenneth W. (1986). "Discovery Systems". [PDF](http://bitsavers.informatik
 
 Haase, Ken (1987). "Discovery Systems: from AM to CYRANO" [PDF](https://pdfs.semanticscholar.org/1907/d37886929b81e8d0688b8b6514cb2e6d8258.pdf)
 
+Huebner, Richard A. (2009). "DIVERSITY-BASED INTERESTINGNESS MEASURES FOR ASSOCIATION RULE MINING". [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.572.8717&rep=rep1&type=pdf)
+
 Larson, C. E. (?). "A Survey of Research in Automated Mathematical Conjecture-Making" [PDF](http://www.people.vcu.edu/~clarson/larson-graphs_and_discovery.pdf)
 _See also_ [Larson's homepage](http://www.people.vcu.edu/~clarson/)
 
@@ -60,6 +62,6 @@ Shen, Wei-Min (1988). "Functional transformations in AI discovery systems". [PDF
 
 Steel, G, Colton, S, Bundy, A & Walsh, & T (2000). "Cross Domain Mathematical Concept Formation". [PDF](https://www.research.ed.ac.uk/portal/files/25316571/Cross_domain_Mathematical_Concept_Formation.pdf)
 
-
+Tan, Pang-Ning, and Vipin Kumar (2000). "Interestingness Measures for Association Patterns : A Perspective". [PDF](https://cs.fit.edu/~pkc/ml/related/tan-postkdd00.pdf)
 
 
