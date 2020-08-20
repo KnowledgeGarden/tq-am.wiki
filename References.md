@@ -6,6 +6,10 @@ Colton, Simon, Alan Bundy and Toby Walsh (2000). "On The Notion Of Interestingne
 
 Colton, Simon, Pedro Torres, Paul Cairns, and Volker Sorge (2006). "Managing Automatically Formed Mathematical Theories". [PDF](http://ccg.doc.gold.ac.uk/ccg_old/papers/colton_mkm06.pdf)
 
+De Bie, Tijl (2013). "Subjective interestingness in exploratory data mining" [PDF](http://www.tijldebie.net/system/files/IDA_tijl.pdf) See also [**here**](http://www.interesting-patterns.net/)
+
+Geng, Liqiang, and Howard J. Hamilton (2006). "Interestingness Measures for Data Mining: A Survey". [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.594.7759&rep=rep1&type=pdf)
+
 Greiner, Russell and Douglas B. Lenat (1980). "A Representation Language Language". [PDF](https://www.aaai.org/Papers/AAAI/1980/AAAI80-047.pdf) 
 
 Haase, Kenneth W. (1986). "Discovery Systems". [PDF](http://bitsavers.informatik.uni-stuttgart.de/pdf/mit/ai/aim/AIM-898.pdf)
@@ -39,7 +43,12 @@ Lenat, Douglas B. and Edward A. Feigenbaum (1991). "On the thresholds of knowled
 
 Lenat, D.B. and John Seely Brown (1983). "Why AM and Eurisko Appear to Work".  [PDF](https://www.aaai.org/Papers/AAAI/1983/AAAI83-059.pdf)
 
+McGarry, K. (2005). "A survey of interestingness measures for knowledge discovery". [PDF](https://www.researchgate.net/profile/Kenneth_Mcgarry/publication/220254325_McGarry_K_A_survey_of_interestingness_measures_for_knowledge_discovery_Know_Eng_Rev_2001_39-61/links/02bfe51234e62cc90c000000/McGarry-K-A-survey-of-interestingness-measures-for-knowledge-discovery-Know-Eng-Rev-2001-39-61.pdf)
+
 Mead, David S. (1989). "Learning Through Exploration". MS Thesis [PDF](http://cs.brown.edu/research/pubs/theses/masters/1989/mead.pdf)
+
+Natarajan, Rajesh, and B. Shekar (2005). "Interestingness of association rules in data mining: Issues
+relevant to e-commerce" [PDF](https://www.ias.ac.in/article/fulltext/sadh/030/02-03/0291-0309)
 
 Oresky, Colleen M., Douglas B. Lenat, Albert Clarkson, and Stephen H. Kaisler (1991). "Strategic Automatic Discovery System (STRADS)".  Book chapter. [PDF](https://www.researchgate.net/publication/262313130_Strategic_automatic_discovery_system_STRADS)
 
